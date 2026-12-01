@@ -1,0 +1,20 @@
+{
+  "name": "dimensionality-reduction",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000p\u0000r\u0000i\u0000n\u0000c\u0000i\u0000p\u0000a\u0000l\u0000 \u0000c\u0000o\u0000m\u0000p\u0000o\u0000n\u0000e\u0000n\u0000t\u0000 \u0000a\u0000n\u0000a\u0000l\u0000y\u0000s\u0000i\u0000s\u0000 \u0000d\u0000i\u0000m\u0000e\u0000n\u0000s\u0000i\u0000o\u0000n\u0000a\u0000l\u0000i\u0000t\u0000y\u0000 \u0000r\u0000e\u0000d\u0000u\u0000c\u0000t\u0000i\u0000o\u0000n\u0000",
+  "homepage": "https://github.com/meatbags/dimensionality-reduction#readme",
+  "bugs": {
+    "url": "https://github.com/meatbags/dimensionality-reduction/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/meatbags/dimensionality-reduction.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
